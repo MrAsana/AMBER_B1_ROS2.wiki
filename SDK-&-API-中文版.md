@@ -1,5 +1,3 @@
-Amber-B1
-![](Aspose.Words.092f5f37-11fe-49c0-8dfc-8e6c30fce6a5.001.png)
 
 目录
 
@@ -26,8 +24,7 @@ Amber-B1
 
 [五、设置	13](#_bookmark14)
 
-第 9 页 共 13 页
-![](Aspose.Words.092f5f37-11fe-49c0-8dfc-8e6c30fce6a5.002.png)
+
 ## **一、机器人初始化**
  ### **1.机械臂电源开关操作**
 
