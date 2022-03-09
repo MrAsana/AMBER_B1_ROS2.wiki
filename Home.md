@@ -2,6 +2,9 @@ Welcome to the AMBER_B1 wiki!
 
 AMBER B1 is an easy-to-use modular robotics arm for developing commercial robotic applications, prototyping designs, and benchmarking algorithms.
 
+## Important: Once you want to power off B1, PUT B1 BACK to Zero Position or a Safe Posture!!
+## Keep B1 on Zero Position before you power it on.
+
 ![AMBER B1](https://github.com/AmberInside/Amber_AI_ROS2/raw/main/Docs/B1-1024.jpg)
 
 ## AMBER B1 Hardware Quickstart
