@@ -7,7 +7,9 @@ AMBER B1 is an easy-to-use modular robotics arm for developing commercial roboti
 
 ![AMBER B1](https://github.com/AmberInside/Amber_AI_ROS2/raw/main/Docs/B1-1024.jpg)
 
-## AMBER B1 Hardware Quickstart
+## AMBER B1 Hardware Quickstart 
+ Master system passwd is amber by default.
+
 ![Hardware Quickstart](https://user-images.githubusercontent.com/100269622/157240933-e06d27f5-c679-4a25-bd61-4399849cd1c0.png)
 
 More Details, go https://github.com/MrAsana/AMBER_B1_ROS2/wiki/AMBER-B1-hardware--quickstart
