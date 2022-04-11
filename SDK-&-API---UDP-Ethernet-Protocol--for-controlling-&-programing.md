@@ -33,7 +33,7 @@
 > **Correspondence code**: This field used in request command is customized by developpe, and must be attached in reply message. 
     By this way we add the reponse feature for UDP communication to show whether there is udp packet loss. We suggest this code creased once per request to avoid to be conflict with the different request.     
 
-> **Most of the command control axis 1~7, unless specified statement of including gripper control by Joint ID of 8 or 9.  
+> **Most of the command is for axis 1~7, unless specified statement of including gripper control by Joint ID of 8 or 9.  
 
 ## **一、 Initialize Robot**
  ### **1.Power ON/OFF**
