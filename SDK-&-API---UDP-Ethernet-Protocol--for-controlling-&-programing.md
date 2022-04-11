@@ -238,9 +238,12 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 4</td><td colspan="2">Length, 44</td><td colspan="4">Correspondence code</td><td>Joint target position | Time to target</td>
  </tr>
   <tr>
-   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">uint32_t</td>
+   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">uint32_t per field</td>
   </tr>
 </table>
+
+> - A field means a specific joint's position/speed/time to target data.
+> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
 
  **Return：**
@@ -295,8 +298,8 @@ Attention: Even if moving a specific joint, the other joints target position is 
   </tr>
 </table>
 
-> -A field means a specific joint's position/speed/time to target data.
-> -Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
+> - A field means a specific joint's position/speed/time to target data.
+> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
 
@@ -328,9 +331,12 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 6</td><td colspan="2">Length, 36</td><td colspan="4">Correspondence code</td><td>|X-Y-Z|R-P-Y|Time to target|</td> 
  </tr>
   <tr>
-   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td>uint32_t</td>
+   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td>uint32_t per field</td>
   </tr>
 </table>
+
+> - A field means a specific joint's position/speed/time to target data.
+> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
 
@@ -383,7 +389,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 2</td><td colspan="2">Length, 9</td><td colspan="4">Correspondence code</td><td>result<br>0/1/2</td> 
  </tr>
   <tr>
-   <td>Type</td><td colspan="9">uint8_t</td>
+   <td>Type</td><td colspan="9">uint8_t per byte</td>
   </tr>
 </table>
 
@@ -422,7 +428,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 3</td><td colspan="2">Length, 9</td><td colspan="4">Correspondence code</td><td>Result<br>0/1</td> 
  </tr>
   <tr>
-   <td>Type</td><td colspan="9">uint8_t</td>
+   <td>Type</td><td colspan="9">uint8_t per byte</td>
   </tr>
 </table>
 
@@ -506,6 +512,6 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 9</td><td colspan="2">Length, 9</td><td colspan="4">Correspondence code</td><td>Result: 0/1</td> 
  </tr>
   <tr>
-   <td>Type</td><td colspan="9">uint8_t</td>
+   <td>Type</td><td colspan="9">uint8_t per byte</td>
   </tr>
 </table>
