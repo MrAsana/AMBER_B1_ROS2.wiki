@@ -147,7 +147,7 @@ The command to check the listening mode status (Ready to work)
    <td>Request bytes</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td>
   </tr>
   <tr>
-   <td>Data</td><td colspan="2">Command Number, 7</td><td colspan="2">Length, 12</td><td colspan="4">Joint ID</td><td colspan="4">Joint ID to be calibrated<br>1~9</td>
+   <td>Data</td><td colspan="2">Command Number, 7</td><td colspan="2">Length, 12</td><td colspan="4">Correspondence code</td><td colspan="4">Joint ID to be calibrated<br>1~9</td>
  </tr> 
   <tr>
    <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">uint32_t</td>
