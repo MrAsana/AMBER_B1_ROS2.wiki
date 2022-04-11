@@ -33,7 +33,7 @@
 > **Correspondence code**: This field used in request command is customized by developpe, and must be attached in reply message. 
     By this way we add the reponse feature for UDP communication to show whether there is udp packet loss. We suggest this code creased once per request to avoid to be conflict with the different request.     
 
-> **Most of the command is for axis 1~7, unless specified statement of including gripper control by Joint ID of 8 or 9.  
+> **Most of the command control axis 1~7, unless specified statement of including gripper control by Joint ID of 8 or 9.  
 
 ## **一、 Initialize Robot**
  ### **1.Power ON/OFF**
@@ -211,7 +211,7 @@ The command to check the listening mode status (Ready to work)
 </table>
 
 > - The last 112 Bytes are |Joint ID 1\~7 position|Joint ID 1\~7 speed| X-Y-Z |Roll-Pitch-Yaw|XYZ speed|R-P-Y angular speed|Arm Angle|
-> - Data type of 112 bytes is float. As above, every field of specific joint status has 4 bytes, uint8_t per byte.
+> - Data type of 112 bytes is float. Every specific status of a joint has 4 bytes, uint8_t per byte.
 
 <table>
   <tr>
@@ -242,7 +242,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
   </tr>
 </table>
 
-> - A field means a specific joint's position/speed/time to target data.
+> - A field means the data  of a specific joint's position or speed or time to target.
 > - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
 
@@ -298,7 +298,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
   </tr>
 </table>
 
-> - A field means a specific joint's position/speed/time to target data.
+> - A field means the data  of a specific joint's position or speed or time to target.
 > - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
@@ -335,7 +335,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
   </tr>
 </table>
 
-> - A field means a specific joint's position/speed/time to target data.
+> - A field means the data  of a specific joint's position or speed or time to target.
 > - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
