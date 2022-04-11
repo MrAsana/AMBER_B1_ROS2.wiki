@@ -238,13 +238,9 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 4</td><td colspan="2">Length, 44</td><td colspan="4">Correspondence code</td><td>Joint target position | Time to target</td>
  </tr>
   <tr>
-   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">uint32_t per field</td>
+   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">float</td>
   </tr>
 </table>
-
-> - A field means the data  of a specific joint's position or speed or time to target.
-> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
-
 
  **Return：**
 
@@ -278,7 +274,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 5</td><td colspan="2">Length, 12+36\*N</td><td colspan="4">Correspondence code</td><td colspan="4">N Data List</td>
  </tr> 
   <tr>
-   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">uint32_t</td>
+   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">float</td>
   </tr>
 </table>
 
@@ -294,12 +290,9 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td>Joint ID 1~7 target position  | Time to target</td>
  </tr> 
   <tr>
-   <td>Type</td><td>uint32_t per field</td>
+   <td>Type</td><td>float</td>
   </tr>
 </table>
-
-> - A field means the data  of a specific joint's position or speed or time to target.
-> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
 
@@ -331,12 +324,9 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>Data</td><td colspan="2">Command Number, 6</td><td colspan="2">Length, 36</td><td colspan="4">Correspondence code</td><td>|X-Y-Z|R-P-Y|Time to target|</td> 
  </tr>
   <tr>
-   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td>uint32_t per field</td>
+   <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td>float</td>
   </tr>
 </table>
-
-> - A field means the data  of a specific joint's position or speed or time to target.
-> - Every field of specific joint status has 4 bytes, uint8_t per byte, that means uint32_t per field
 
  **Return：**
 
