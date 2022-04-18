@@ -36,8 +36,8 @@ It's a web based Graphical User Interface  with kinematics algorithm at the back
 
 **Important: Keeping B1 on Zero position before dragging.
 
-* ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/1.png) Input a file name or open a file created before, click the Record button![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/2.png) while you're ready to drag. Click ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/3.png) when it's done. 
-* ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/4.png)![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/5.png)![] Open a file to replay.  The replay repeats until you Click ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/6.png).
+* ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/1.png) Input a file name or open a file created before, click the Record button![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/2.png) while you're ready to drag. Click "Stop Recording"![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/3.png) when it's done. 
+* ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/4.png)![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/5.png)! Open a file and click "replay".  The replay will repeats until you Click "Stop Replaying"![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/6.png).
 * ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/7.png) To adjust the sampling frequency to meet your requests. It's 200ms by default.
 --Currently we suggest it's less than 30 seconds for every dragging. 
 
@@ -50,9 +50,8 @@ When you are familiar with B1 and want to reset or change the zero position, jus
 
 ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/4.png) To adjust the intensity of the gripper to hold the payload. It's 10 by default. 
 
+### AMBER also offers to access the Master remotely, like Ipad or laptop with cable or WIFI in the same LAN network. 
 ![Gripper](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/Information-s.png)
-
-AMBER also offers to access the Master remotely in the same LAN network.  
 
 > Step 1, Download the lates update of b1.sh and replace the one in the directory of /home/amber.
 
