@@ -59,7 +59,7 @@ like Ipad or laptop with cable or WIFI in the same LAN network.
 
 [The latest update of b1.sh ](https://github.com/MrAsana/AMBER_B1_ROS2/blob/main/Scripts/b1.sh)
 
-> Step2, Connect the Master LAN Port 1 to a router (DHCP enabled) by a regular Ethernet cable to get IP![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/1.png). 
+> Step2, Connect the Master LAN1 port to a router (DHCP enabled) by a regular Ethernet cable to get IP![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/1.png). 
 
 > **Important: The Ethernet Port 2 is only for connecting to the X-hub. 
 
