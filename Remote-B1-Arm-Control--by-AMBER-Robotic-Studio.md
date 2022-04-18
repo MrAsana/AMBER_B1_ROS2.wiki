@@ -10,7 +10,7 @@
 
 > Step2, Connect the Master LAN1 port to a router (DHCP enabled) by a regular Ethernet cable to get IP![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/1.png). 
 
-> **Important: The Ethernet Port 2 is only for connecting to the X-hub. 
+> **Important: The Ethernet LAN2 is only for connecting to the X-hub. 
 
 For expample, as shown above, the IP of the Master obtained from the router is 192.168.1.9, select this option and submit by the button,"Configuration".
 
