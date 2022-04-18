@@ -50,7 +50,9 @@ When you are familiar with B1 and want to reset or change the zero position, jus
 
 ![](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/4.png) To adjust the intensity of the gripper to hold the payload. It's 10 by default. 
 
-### AMBER also offers to access the Master remotely, like Ipad or laptop with cable or WIFI in the same LAN network. 
+### AMBER also offers to access the Master remotely, 
+
+like Ipad or laptop with cable or WIFI in the same LAN network. 
 ![Gripper](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/imgs/Information-s.png)
 
 > Step 1, Download the lates update of b1.sh and replace the one in the directory of /home/amber.
