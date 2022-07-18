@@ -6,9 +6,9 @@ Step 1, Open a terminal to input the command below click "Enter".
 
 Step 2, Input the command below and clikc "Enter".
 
-`ros2 lauch amber_b1_bringup  amber_b1_hw_gui_ethercat.launch.py'
+`ros2 lauch amber_b1_bringup  amber_b1_hw_gui_ethercat.launch.py`
 
-And you will see the AMBER B1 ros log, there shouldn't have any message including "error".
+And you will see the AMBER B1 log in the terminal, there shouldn't have any message including "error".
 
 Step 3, Open another terminal and input the command below.
 `python3 amber_robot_backend/manage.py runserver 0.0.0.0:8080`
