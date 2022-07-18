@@ -14,7 +14,7 @@ AMBER B1 is an easy-to-use modular robotics arm for developing commercial roboti
 
 More Details, go https://github.com/MrAsana/AMBER_B1_ROS2/wiki/AMBER-B1-hardware--quickstart
 
-## AMBER B1 Studio software quickstart
+## ARS(AMBER Robot Studio) web GUI base software quickstart
 AMBER B1 Studio is a web-based, easy to use and userful tool for online configuring, dragging to program and testing. It's a good start to launch and  understand AMBER B1 Robotic Arm.
  ![AMBER Studio Homepage](https://github.com/AmberInside/Amber_AI_ROS2/blob/main/Docs/AMB_controller/homepage2.png)
 
