@@ -12,6 +12,10 @@ About Zero Position, see https://raw.githubusercontent.com/AmberInside/Amber_AI_
 
 `/home/amber/b1.sh`
 
+`*** If AMBER B1 doesn't work or something wrong, please see the backend service log by the link below. Or mail it to us to help to locate the issues.`
+`https://github.com/MrAsana/AMBER_B1_ROS2/wiki/Launch-AMBER-Robot-Studio--backend-service--to--show-log-step-by-step`
+
+
 ### Step 3, open firefox and visit http://127.0.0.1:85/
 
 If everthing goes well, the degree of the aixes will be updated on the MAIN page. 
