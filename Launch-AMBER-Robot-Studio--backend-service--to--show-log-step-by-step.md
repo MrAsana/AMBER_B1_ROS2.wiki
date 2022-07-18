@@ -18,4 +18,4 @@ And you will see the AMBER B1 backend service start without any mesage including
 
 Step 4, Open firefox to visit "http://127.0.0.1:85" to control or program AMBER B1. 
 
-On the main page, you will see the joint status is updateing, so is the TCP (Cartesian cordinate status). 
+On the main page, the joint status is blinking, so is the TCP (Cartesian coordinates status). 
