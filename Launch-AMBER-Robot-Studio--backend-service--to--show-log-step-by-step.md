@@ -16,3 +16,5 @@ Step 3, Open another terminal and input the command below.
 And you will see the AMBER B1 backend service start without any mesage including "error".
 
 Step 4, Open firefox to visit "http://127.0.0.1:85" to control or program AMBER B1. 
+
+On the main page, you will see the joint status is updateing, so is the TCP (Cartesian cordinate status). 
