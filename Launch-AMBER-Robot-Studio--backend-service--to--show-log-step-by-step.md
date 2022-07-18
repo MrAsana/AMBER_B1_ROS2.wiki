@@ -1,6 +1,8 @@
 If there's anything woring with the ARS(AMBER Robot Studio), please follow the steps below EXACTLY! The output log file is important to us to locate the issues!
 
-Step 1, Open a terminal to input the command below click "Enter". **(Very important, some user often forget to input this command.)**
+Step 1, Open a terminal to input the command below click "Enter". 
+
+### (Very important, some user often miss this step.)
 
 `sudo -sE`
 
