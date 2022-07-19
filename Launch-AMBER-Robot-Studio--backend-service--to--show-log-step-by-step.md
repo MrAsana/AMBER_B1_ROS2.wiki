@@ -14,7 +14,7 @@ And you will see the AMBER B1 log in the terminal, there shouldn't have any mess
 
 Step 3, Open another terminal and input the command below.
 
-`python3 amber_robot_backend/manage.py runserver 0.0.0.0:8080`
+`python3 amber_robot_studio_backend/manage.py runserver 0.0.0.0:8080`
 
 And you will see the AMBER B1 backend service start without any mesage including "error".
 
