@@ -15,6 +15,19 @@ About Zero Position, see https://raw.githubusercontent.com/AmberInside/Amber_AI_
 `*** If AMBER B1 doesn't work or something wrong, please see the backend service log by the link below. Or mail it to us to help to locate the issues.`
 https://github.com/MrAsana/AMBER_B1_ROS2/wiki/Launch-AMBER-Robot-Studio--backend-service--to--show-log-step-by-step
 
+### Useful:Debug mode for AMBER B1 control.
+If there is any issue or you want to see the AMBER B1 ROS2 and B1 backend service log,  try another bash command as below.
+
+#### Step 1, Open a terminal to start AMBER Master Service for ROS2.
+ 
+`sudo -sE`
+`ros2 launch amber_b1_bringup amber_b1_hw_gui_ethercat.launch.py`
+
+#### Step 2, Open another terminal to start AMBR backend serveice, the current directory should be /home/amber.
+
+`python3 amber_robot_studio_backend/manage.py runserver 0.0.0.0:8080`
+        
+By this way, you will see the log for AMBER ROS and backend service, this will be helpful to locate the issue once you need help.
 
 ### Step 3, open firefox and visit http://127.0.0.1:85/
 
