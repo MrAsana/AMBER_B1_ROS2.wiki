@@ -282,7 +282,7 @@ Attention: Even if moving a specific joint, the other joints target position is 
    <td>First 12 bytes</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td>
   </tr>
   <tr>
-   <td>Data</td><td colspan="2">Command Number, 5</td><td colspan="2">Length, 12+36\*N</td><td colspan="4">Correspondence code</td><td colspan="4">N Data List</td>
+   <td>Data</td><td colspan="2">Command Number, 5</td><td colspan="2">Length, 12+36*N</td><td colspan="4">Correspondence code</td><td colspan="4">N Data List</td>
  </tr> 
   <tr>
    <td>Type</td><td colspan="2">uint16_t</td><td colspan="2">uint16_t</td><td colspan="4">uint32_t</td><td colspan="4">float</td>
