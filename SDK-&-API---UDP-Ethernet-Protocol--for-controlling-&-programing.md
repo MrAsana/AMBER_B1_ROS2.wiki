@@ -1,4 +1,4 @@
-`Updated in Dec 11 2022`
+`Updated in Oct 11 2023`
 - [Units & Definitions:](#units--Definitions)
 - [**一、 Initialize Robot**](#一-initialize-robot)
   - [**1.Power ON/OFF**](#1power-onoff)
