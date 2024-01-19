@@ -21,6 +21,4 @@ AMBER B1 Studio is a web-based, easy to use and userful tool for online configur
 More details, go https://github.com/MrAsana/AMBER_B1_ROS2/wiki/Launch-AMBER-Robotics-Studio,-the-web-based-tool-for-AMBER-B1
 
 ## Protocol for AMBER B1 SDK & APIs
-Go to check [AMBER B1 SDK & API ----- UDP Protocol](https://github.com/MrAsana/AMBER_B1_ROS2/wiki/SDK-&-API---UDP-Ethernet-Protocol--for-controlling-&-programing)
-
-Thanks all for your strong backing.
+Go to check [AMBER B1 SDK & API ----- UDP Protocol](https://github.com/MrAsana/UDP-Protocol-API)
