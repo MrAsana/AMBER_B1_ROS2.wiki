@@ -7,7 +7,7 @@
 
 ① Install AMBER-B1 on a fixed stand, as shown in Figure 1.
 
-![image](https://user-images.githubusercontent.com/100269622/157228871-21470768-3a73-4e98-80b3-ac70095db13f.png)
+![image](https://raw.githubusercontent.com/AmberInside/Amber_AI_ROS2/main/Docs/initial_position.png)
 
 Figure 1
 
