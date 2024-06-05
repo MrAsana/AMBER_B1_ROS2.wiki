@@ -1,9 +1,9 @@
 
 ##ASSEMBLY INSTRUCTIONS
 
-***Master system default passwd is amber
+***Master system default username is amber, the password is a or amber. 
 
-![Hardware quick start](https://github.com/MrAsana/AMBER_B1_ROS2/blob/main/docs/imgs/B1_2nd%20edition%20%20Quickstart%20-0000.png)
+![Hardware quick start](https://raw.githubusercontent.com/MrAsana/AMBER_B1_ROS2/B1_ROS2_V1.0/docs/imgs/B1_2nd%20edition%20%20Quickstart%20-0000.png)
 
 ① Install AMBER-B1 on a fixed stand, as shown in Figure 1.
 
